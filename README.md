@@ -105,6 +105,19 @@ original-bitcoin-laboratory/     (container — not a repo)
 └── lab/{ common/  pre-genesis/  genesis/ }     three independent git repos
 ```
 
+## Check Markdown links
+
+Run [Lychee](https://lychee.cli.rs/) v0.24.2 from the repository root:
+
+```bash
+lychee --offline --include-fragments=anchor-only --no-progress --root-dir . '**/*.md'
+```
+
+The check covers links to local files and heading anchors throughout this
+repository. It skips HTTP links, including links to sibling repositories.
+GitHub Actions runs the check on pull requests targeting `main` and pushes
+to `main` or `test/**` branches.
+
 ## Provenance & method
 
 Authority is **only** the two hash‑verified archives, plus the whitepaper *as a weaker,
