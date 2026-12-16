@@ -6,7 +6,9 @@ executable** reconstruction and **neutral conformance study** of the earliest Bi
 grounded in two **hash‑verified archives + the whitepaper** — the sole authority
 ([`AUTHORITY.md`](AUTHORITY.md)) — and re‑derived here, independent of any outside account.
 
-**How to check any of it:** `python genesis/scripts/reproduce.py` re‑runs every suite and regenerates
+**How to check any of it:** after the
+[Genesis setup](https://github.com/original-bitcoin-laboratory/genesis/blob/main/README.md#reproduce-the-executable-reconstruction),
+`python scripts/reproduce.py`, run from the `genesis/` root, re‑runs the Python suites and regenerates
 the derived matrices from source; the step list is in the script and each run writes
 `reproduce-manifest.json` with the counts. Evidence
 is labelled on a ladder: *declared → implemented → reachable → consensus‑relevant → executed
@@ -101,6 +103,8 @@ coin.
 
 ---
 
-*Reproduce:* `python genesis/scripts/reproduce.py`. *Authority:* the two hash‑verified
+*Reproduce:* `python scripts/reproduce.py` from the `genesis/` root, after the
+[Genesis setup](https://github.com/original-bitcoin-laboratory/genesis/blob/main/README.md#reproduce-the-executable-reconstruction).
+*Authority:* the two hash‑verified
 archives + whitepaper ([`AUTHORITY.md`](AUTHORITY.md)). *License:* MIT © 2026 parthod0x
 for the lab tooling (named copyright holder in `LICENSE`); the historical Bitcoin sources keep Satoshi's 2009 MIT notice.
