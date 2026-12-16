@@ -85,11 +85,13 @@ public **JAN09‑X** anchor is **currently reachable** (availability is not guar
 ([`genesis/docs/ANNOUNCE.md`](https://github.com/original-bitcoin-laboratory/genesis/blob/main/docs/ANNOUNCE.md)).
 Still **not money**: a network to inspect and run, not an asset.
 
-One command re‑proves everything:
+Follow the [Genesis setup instructions](https://github.com/original-bitcoin-laboratory/genesis/blob/main/README.md#reproduce-the-executable-reconstruction) to set up a Python virtual environment.
+With that environment active, run these commands from the `genesis/` repository root:
 
 ```bash
-python genesis/scripts/reproduce.py        # every suite + regenerated artifacts
-python genesis/scripts/verify_genesis.py   # both experimental genesis blocks re-derive from source
+python -m pip install -e ".[test,refs]"
+python scripts/reproduce.py       # Python suites + regenerated artifacts
+python scripts/verify_genesis.py  # both experimental genesis blocks re-derive from source
 ```
 
 ## Structure — three self‑contained repos
