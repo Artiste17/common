@@ -32,8 +32,8 @@ candidate in the descendant matrix.
 
 ## 1. What actually survives in NOV08 (the authoritative constitution)
 
-Per our verified manifest, the NOV08 archive is **5 files / 5,005 lines**:
-`main.cpp`, `main.h`, `node.cpp`, `node.h`, `readme.txt`. It is an **early witness of
+Per our verified manifest, the NOV08 archive is **5 files**:
+`main.cpp`, `main.h`, `node.cpp`, `node.h` (5,005 lines of C++) and `readme.txt`. It is an **early witness of
 the ledger + networking main loop only**. Absent (all first defined in JAN09):
 `script.*` (opcodetype/CScript/EvalScript/SIGHASH), `key.*` (EC keys/ECDSA),
 `db.*` (Berkeley‑DB storage + `CTxIndex`/`CDiskBlockIndex`), `bignum.h`, `base58.h`,

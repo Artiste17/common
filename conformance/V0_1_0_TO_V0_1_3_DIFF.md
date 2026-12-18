@@ -22,7 +22,7 @@ changes are networking/peer‑discovery robustness plus a version bump.
 
 **Out of authority** (`../AUTHORITY.md`): v0.1.0 is the behavioral oracle; v0.1.3 is a
 successor, treated here as a *measured divergence point* — not a co‑equal edition.
-Genesis tracks the archive. The extracted tree used for the diff stays local.
+Genesis tracks the archive, unedited. The tree used for the diff was extracted read‑only and stays local.
 [Tracked v0.1.3 archive](https://github.com/original-bitcoin-laboratory/genesis/blob/main/artifacts/v013/bitcoin-0.1.3.rar)
 
 ## 1. File‑level presence — no change
