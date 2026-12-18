@@ -21,8 +21,9 @@ changes are networking/peer‑discovery robustness plus a version bump.
 | `bitcoin-0.1.3.rar` | 2,127,418 B | `9a73e0826d5c069091600ca295c6d224` | `3d73b1a80ce775e0cec7f9476644a6bf9b361e99567fd143807ad1d1c81b1756` |
 
 **Out of authority** (`../AUTHORITY.md`): v0.1.0 is the behavioral oracle; v0.1.3 is a
-successor, treated here as a *measured divergence point* — not a co‑equal edition. Bytes
-are not committed (extracted read‑only for the diff, like every archive).
+successor, treated here as a *measured divergence point* — not a co‑equal edition.
+Genesis tracks the archive. The extracted tree used for the diff stays local.
+[Tracked v0.1.3 archive](https://github.com/original-bitcoin-laboratory/genesis/blob/main/artifacts/v013/bitcoin-0.1.3.rar)
 
 ## 1. File‑level presence — no change
 

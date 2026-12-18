@@ -126,9 +126,13 @@ Authority is **only** the two hash‑verified archives, plus the whitepaper *as 
 qualified witness* — the file everyone cites was created **24 March 2009** and its text differs from
 what was announced in October 2008, so it attests to the design as last stated rather than to the
 original document ([`AUTHORITY.md`](AUTHORITY.md)); everything else — SNI‑as‑curator, mirrors, forks,
-v0.1.3, BTC/BCH/BSV docs — is named *out of authority*. Canonical archive bytes are
-fetched from the Nakamoto Institute, verified by hash, not committed and not edited. The
-genesis blocks of the experimental chains are **deterministic** — anyone can regenerate the
+v0.1.3, BTC/BCH/BSV docs — is named *out of authority*. The sibling repositories
+track the original archive bytes from the Nakamoto Institute. Run
+`python scripts/verify-artifacts.py` from each checkout to verify its archives.
+[November 2008 archives](https://github.com/original-bitcoin-laboratory/pre-genesis/tree/main/artifacts/nov08) ·
+[January 2009 archives](https://github.com/original-bitcoin-laboratory/genesis/tree/main/artifacts/jan09)
+
+The genesis blocks of the experimental chains are **deterministic** — anyone can regenerate the
 identical block from source, no live node required. *Use the canonical archives to
 authenticate; use the code to execute; measure everyone else neutrally, from the origin.*
 
