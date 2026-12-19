@@ -94,18 +94,17 @@ python scripts/reproduce.py       # Python suites + regenerated artifacts
 python scripts/verify_genesis.py  # both experimental genesis blocks re-derive from source
 ```
 
-## Structure — three self‑contained repos
+## Laboratory repositories
 
 | Repo | What |
 |---|---|
 | [`common/`](.) (this one) | umbrella: [`WHAT_IS_BITCOIN.md`](WHAT_IS_BITCOIN.md), [`DEFINITIONAL_FIDELITY.md`](DEFINITIONAL_FIDELITY.md), [`THESIS.md`](THESIS.md), [`FINDINGS.md`](FINDINGS.md), [`CLAIMS.md`](CLAIMS.md), [`RELEASE_AS_CANDIDATES.md`](RELEASE_AS_CANDIDATES.md), [`AUTHORITY.md`](AUTHORITY.md), [`ROADMAP.md`](ROADMAP.md), the conformance/attack‑surface matrices, the NOV08‑X design ledger |
-| `pre-genesis/` | **OBL‑NOV08** — the Nov 15 2008 pre‑release witness + inventory |
-| `genesis/` | **OBL‑JAN09** — Bitcoin v0.1.0 (the archive's label; its contents are v0.1.1 — [VERSION_LABEL.md](VERSION_LABEL.md)): the full executable reconstruction + derivatives |
+| [`pre-genesis`](https://github.com/original-bitcoin-laboratory/pre-genesis) | **OBL‑NOV08** — the Nov 15 2008 pre‑release witness + inventory |
+| [`genesis`](https://github.com/original-bitcoin-laboratory/genesis) | **OBL‑JAN09** — Bitcoin v0.1.0 (the archive's label; its contents are v0.1.1 — [VERSION_LABEL.md](VERSION_LABEL.md)): the full executable reconstruction + derivatives |
+| [`original`](https://github.com/original-bitcoin-laboratory/original) | The original v0.1.3 release and the replay of the 2009 chain with its unmodified program |
+| [`bitcoin-whitepaper`](https://github.com/original-bitcoin-laboratory/bitcoin-whitepaper) | The whitepaper version register and tools for verifying and comparing the surviving PDFs |
 
-```text
-original-bitcoin-laboratory/     (container — not a repo)
-└── lab/{ common/  pre-genesis/  genesis/ }     three independent git repos
-```
+Organization-wide contribution and reporting files are in [`.github`](https://github.com/original-bitcoin-laboratory/.github).
 
 ## Check Markdown links
 
