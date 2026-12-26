@@ -125,9 +125,13 @@ Authority is **only** the two hash‑verified archives, plus the whitepaper *as 
 qualified witness* — the file everyone cites was created **24 March 2009** and its text differs from
 what was announced in October 2008, so it attests to the design as last stated rather than to the
 original document ([`AUTHORITY.md`](AUTHORITY.md)); everything else — SNI‑as‑curator, mirrors, forks,
-v0.1.3, BTC/BCH/BSV docs — is named *out of authority*. The sibling repositories
-track the archive bytes as the Nakamoto Institute publishes them, unedited. Run
-`python scripts/verify-artifacts.py` from each checkout to verify them by hash.
+v0.1.3, BTC/BCH/BSV docs — is named *out of authority*.
+
+The `pre-genesis` and `genesis` repositories track the archive bytes as the Nakamoto
+Institute publishes them, unedited. From each checkout's root, run
+`python3 scripts/verify-artifacts.py` on Linux, macOS, or WSL. In Windows PowerShell,
+run `python scripts/verify-artifacts.py`.
+
 [November 2008 archives](https://github.com/original-bitcoin-laboratory/pre-genesis/tree/main/artifacts/nov08) ·
 [January 2009 archives](https://github.com/original-bitcoin-laboratory/genesis/tree/main/artifacts/jan09)
 
